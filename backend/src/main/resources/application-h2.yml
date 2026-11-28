@@ -1,0 +1,14 @@
+# Temporary in-memory database for UI checks when MySQL is not configured.
+# Default profile still uses MySQL placement_db. Do not use this profile in production.
+spring:
+  datasource:
+    url: jdbc:h2:mem:placement_db;MODE=MySQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect

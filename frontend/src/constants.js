@@ -1,0 +1,11 @@
+export const BRANCHES = ["CSE", "IT", "ECE", "EEE", "MECH", "CIVIL", "AIML"];
+
+export const DRIVE_STATUSES = ["UPCOMING", "ONGOING", "COMPLETED", "CANCELLED"];
+
+export const APPLICATION_STATUSES = [
+  "APPLIED",
+  "SHORTLISTED",
+  "INTERVIEW",
+  "SELECTED",
+  "REJECTED",
+];
